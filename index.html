@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peringatan Waspada Penipuan</title>
+    <style>
+        :root {
+            --danger: #d9534f;
+            --dark: #2c3e50;
+        }
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .alert-card {
+            background: white;
+            max-width: 500px;
+            width: 100%;
+            border-top: 8px solid var(--danger);
+            border-radius: 12px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            padding: 25px;
+            text-align: center;
+        }
+        .badge {
+            background: var(--danger);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 12px;
+            text-transform: uppercase;
+        }
+        .target-photo {
+            width: 180px;
+            height: 180px;
+            border-radius: 10px;
+            object-fit: cover;
+            margin: 20px 0;
+            border: 3px solid #eee;
+        }
+        h1 { font-size: 22px; color: var(--dark); margin: 10px 0; }
+        .info-box {
+            background: #fff5f5;
+            border: 1px solid #feb2b2;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: left;
+            margin: 20px 0;
+        }
+        .info-item {
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+        .label { font-weight: bold; color: var(--danger); }
+        .description {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #555;
+            background: #f1f1f1;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        .btn-report {
+            display: block;
+            background: var(--dark);
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="alert-card">
+    <span class="badge">Waspada / Alert</span>
+    <h1>Laporan Ketidakjujuran</h1>
+    
+    <!-- Ganti URL di src dengan foto orang tersebut -->
+    <img src="https://lh3.googleusercontent.com/d/1UcAq0-6yR0kj-vL1NdNcJ9ZRidC1Lm9Z" alt="Foto Oknum" class="target-photo">
+
+    <div class="info-box">
+        <div class="info-item">
+            <span class="label">Identitas/Alias:</span> 
+            <span>[JUJU] bisa menggunakan nama lain</span>
+        </div>
+        <div class="info-item">
+            <span class="label">No. Telepon/WA:</span> 
+            <span>[62895320355287]</span>
+        </div>
+        <div class="info-item">
+            <span class="label">Kronologi:</span>
+            <p class="description">
+                Faker ( menggunakan foto orang lain ).
+            </p>
+        </div>
+    </div>
+
+    <p style="font-size: 12px; color: #888;">
+        Halaman ini dibuat sebagai peringatan agar tidak ada korban tambahan. Pastikan data yang dimasukkan akurat © keluarga besar aether.
+    </p>
+    
+    <a href="https://chat.whatsapp.com/KT00tWFx5OiDpX0sFTTmSo" class="btn-report">
+        Hubungi Korban Lain / Diskusi
+    </a>
+</div>
+
+</body>
+</html>
